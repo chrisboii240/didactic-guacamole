@@ -81,3 +81,15 @@ Each map runs about 2-3 minutes. It's hard from the first minute and gets harder
 - **Weapon wheel:** **Tab** (or **GUNS**) opens it and slows time. Move the mouse or tap a weapon to pick it.
 - **Home screen:** Game / Settings / Controls tabs. Settings has a tick-box list of graphics looks plus 4 simple toggles. Everything else is under "More options".
 - Console cheats for testing: `chests` drops the next chest, `cores` gives all 4 (needs `sv_cheats 1`).
+
+## Parkour
+- **Wall-run:** jump next to a building and keep holding forward (and a little toward the wall). You run along it for up to about 2 s, and the camera and your body lean with the run.
+- **Wall-climb:** run straight at a wall and jump to run up it (about 6-8 m).
+- **Wall-jump:** press Space while on or touching a wall to kick off it. It resets your double jump and adds a little jet fuel. Keep holding Space to fly with the jetpack, and shoot the whole time.
+- Strafing also leans the camera a little. Jet fuel now slowly recharges on the ground on every map.
+
+## Realistic city
+- Buildings are generated in 3D: real window frames, glass that reflects the sky, sills, stone lintels, lit rooms with curtains, boarded and broken windows, AC units, storefront glass or graffiti-tagged roll-down shutters, canvas awnings, neon shop signs (some flicker or have dead letters), ledges between floors, cornices and parapets, fire escapes, drainpipes, rooftop water towers, AC units and antennas, plus darkening where walls meet the ground. Wall materials vary: red, brown and painted brick, concrete, stucco.
+- Street: crosswalks, blinking amber traffic signals, wooden utility poles with sagging power lines, hydrants, parking meters, newspaper boxes, benches, manholes.
+- Trees and bushes use leafy textures and irregular shapes instead of smooth cones and balls.
+- **City Dusk** (new default look) and **City Day** use a physically based sky with matching sun shadows and reflections. Glow and flashlight haze are tuned per look so daylight stays crisp.
