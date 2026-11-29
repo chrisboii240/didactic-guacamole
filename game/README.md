@@ -93,3 +93,14 @@ Each map runs about 2-3 minutes. It's hard from the first minute and gets harder
 - Street: crosswalks, blinking amber traffic signals, wooden utility poles with sagging power lines, hydrants, parking meters, newspaper boxes, benches, manholes.
 - Trees and bushes use leafy textures and irregular shapes instead of smooth cones and balls.
 - **City Dusk** (new default look) and **City Day** use a physically based sky with matching sun shadows and reflections. Glow and flashlight haze are tuned per look so daylight stays crisp.
+
+## Sound, lighting and detail pass
+- **Guns sound like guns:** each shot is layered from a sharp muzzle crack, a distorted blast body, a low thump and an outdoor echo (reverb). Snipers add a bolt cycle, shotguns a pump, and pistols and rifles sometimes a shell-casing clink. Rockets launch with a whoosh and thump. Explosions have a deep blast, a sub rumble and falling debris.
+- **Footsteps** follow your stride and the surface: asphalt, concrete sidewalks, grass, dirt, metal (lab), rock (gate) and wood. Running is louder than walking, plus there's a landing thud.
+- **Quieter overall** with a **Volume** slider in Settings. The background drone (the watery sound) and the heartbeat pulse are gone, and monster voices are quieter and less frequent.
+- **Lighting:** warm light pools under every street lamp, a cool backlight that gives characters shape, and smoother firelight flicker.
+- **Flames** are real animated shader fire instead of sprites, with rising embers.
+- **Pickups are limited:** fewer placed health and ammo boxes, monsters drop them only about 10% of the time, and at most 5 drops per level and 4 on the ground at once.
+- **Look behind you:** hold **Z** (or LOOK BACK on touch, Back/Select on a gamepad).
+- **City detail:** detailed cars (sedans, hatchbacks, SUVs, pickups and vans with glass cabins, pillars, chrome rims and spokes, headlights, taillights, bumpers, grilles, mirrors, door seams and plates; wrecks have rust, flat tires and smashed glass) parked along the street. Suburban houses with clapboard siding, shingle gable roofs, chimneys, shuttered windows, porches with columns, picket fences and mailboxes. Road patches, cracks, potholes, storm drains and gutters. The gas station has detailed pumps with screens and hoses, canopy lights (some dead), oil stains, lot lines, an ice chest, a propane cage, an air machine and trash cans, plus a FOOD MART sign.
+- **Chests open automatically** the moment you walk up (under a second), and the force field now lasts **25 seconds**.
