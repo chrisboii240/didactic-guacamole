@@ -38,3 +38,26 @@ A health bar with level pips floats over every monster (green = LV 1-2, yellow =
 
 ## Close range
 Firing at a monster within about 4.5 m hits it instantly. Your own launchers never hurt you, but the blast still pushes you, so rocket jumps work.
+
+## Blackout Station survival (from the handoff)
+Main menu → **Blackout Station · Survival** → pick a map (Neon Bio-Lab is the recommended first encounter). The campaign is unchanged and still starts from the level cards.
+
+- The first wave starts after 3 seconds; waves grow (`wavePlan`), with a 10-second break once every monster in a wave is dead.
+- Monster mapping: **husk** → Crawler (upright half-man), **skitter** → Hound (low and fast), **ballast** → armored Crawler (wide, plated).
+- Kills pay credits through the director's ticket IDs, so a monster can only pay once. The **amber terminal** near the start sells Supplies $90, Repair $120 and Overcharge $260, plus every gun and item. Use it with E or B.
+- You start with the Arc Driver and Pulse Carbine (the handoff loadouts) plus an RPG with 6 rockets.
+
+Files: `src/combat.mjs` and `src/survival.mjs` are the handoff modules, unchanged. `index.html` embeds the same code, and a test fails if they drift apart. All tuning lives in the `BALANCE` object in `index.html` (director cap and break time, survival speed and health scale, gun stats, shop prices).
+
+Tests: `node --test game/tests/blackout.test.mjs` (7 acceptance checks: spread and bloom, frame-rate-independent cooldown and reload, ammo transfer, queued spawns, live cap, single reward per death, terminal rules, reticle shape, and module sync).
+
+## Guns
+R reloads, right mouse aims (snipers scope in), and auto-reload is on. Shots go where the crosshair points and stop at the first wall. Moving or jumping widens spread, and holding the trigger blooms it.
+Pistols: Glock 18, SIG P228, Desert Eagle, Dual Berettas · SMGs: MAC-10, MP5, P90 · Shotguns: M3, XM1014 · Rifles: AK-47, M4A1, SG 552, M249 Para · Snipers: Scout, SIG 550, G3SG1, AWP "Arctic", Arctic Sniper Rifle (pierces) · Grenades: HE, Flashbang (blinds monsters), Smoke (monsters lose you) · Kevlar, Night vision (N), Defuse kit.
+The crosshair editor is in the menu and the pause screen (presets Signal, Harbor and Ember, or custom). It's saved between sessions.
+
+## Developer console (~)
+Press **~** (or the Console button) and type `help`. Cheats need `sv_cheats 1` first.
+- `give weapon_ak47 · weapon_awp · spaceweapon_awp · weapon_xm1014 · weapon_m4a1 · weapon_sg552 · weapon_deagle · weapon_elite · weapon_p90 · weapon_glock18 · weapon_g3sg1 · weapon_m3 · weapon_mac10 · weapon_mp5navy · weapon_m249 · weapon_scout · weapon_sig550 · weapon_p228 · weapon_hegrenade · weapon_flashbang · weapon_smokegrenade · weapon_kevlar · weapon_nightvision · weapon_defuser`
+- `impulse 101` ($16,000 and full ammo), `god`, `noclip` / `sv_clipmode 1`, `kill`, `changelevel <1-4|gas|woods|lab|gate>`, `survival <1-4>`, `coop 1` / `deathmatch 1`, `sv_restartround 1`, `timeleft`, `timerefresh`, `net_address`, `+graph` / `-graph` / `net_graph 1`, `-numericping`, `+reload` / `-reload`, `adjust crosshair`, `reticle <preset|setting value>`, `skin [1-5]`, `bind` / `unbind`, `spray` (V), `buy` (B), `cmdlist`, `cvarlist`.
+- Settings: `sv_gravity`, `sv_maxspeed`, `sv_accelerate`, `sv_airaccelerate`, `sv_friction`, `sv_stopspeed`, `cl_forwardspeed` / `cl_backspeed` / `cl_sidespeed`, `sv_aim`, `sv_clienttrace 999999999` (every shot hits), `gl_zmax 0` (see and shoot through walls), `lambert 1` / `r_lightmap 1` (fullbright), `mp_flashlight`, `mp_footsteps`, `mp_startmoney`, `mp_freezetime`, `mp_roundtime`, `mp_timelimit`, `mp_buytime`, `mp_buyanywhere`, `mp_allowmonsters`, `pausable`, `hud_fastswitch`, `hud_deathnoticetime`, `crosshair <0-5>`, `gl_spriteblend 1` (thicker blood), `decalfrequency 0` (unlimited sprays), `ah`, `dm`, `cl_hidefrags`. These are stored but have nothing to act on yet: `mp_autokick`, `mp_friendlyfire`, `mp_c4timer`, `ghosts`, `cl_observercrosshair`, `sv_wateraccelerate`, `sv_waterfriction`.
