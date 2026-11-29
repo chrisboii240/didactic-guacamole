@@ -24,3 +24,12 @@ RPG-9 rocket · Thumper bouncing grenades · Hellhound homing missiles · Hornet
 All monsters and the hero are built in code (`makeHound`, `makeCrawler`, `makeStalker`, `makeBear`, `makeWatcher`, `makeSpecimen`, `makeAbom`, `makeHero`). To use your own, export from Blender as `.glb` (File > Export > glTF 2.0, include animations) and load with `GLTFLoader` in place of the matching `make*` function.
 
 Quality "Low" is meant for phones and the Pi 4 handheld.
+
+## Difficulty ramp
+Every level starts easy: for the first ~10 seconds monsters are level 1 (small, slow, weak hits, ~1/3 health).
+Between 30 and 60 seconds they grow to about full size and strength, and after that they keep evolving up to level 10:
+bigger, more health, faster, harder hits, quicker spitting, and larger waves. Reinforcements also show up during long boss fights.
+A health bar with level pips floats over every monster (green = LV 1-2, yellow = 3-5, red = 6+).
+
+## Close range
+Firing at a monster within about 4.5 m hits it instantly. Your own launchers never hurt you, but the blast still pushes you, so rocket jumps work.
