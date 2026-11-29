@@ -5,10 +5,15 @@ A browser 3D action game built on the look of Chrisboii's Blender renders: the k
 Open `index.html` in a desktop or phone browser (it loads Three.js 0.160.0 from jsDelivr).
 
 ## Levels
-1. **Gas Station Burn**: red sky, black smoke, burning pumps. Boss: The Charred Bear (weak to Thumper).
-2. **Hollow Woods**: black-and-white mist, lightning, flickering flashlight. Boss: The Watcher (weak to Hellhound).
-3. **Neon Bio-Lab**: strobes, specimen tanks, catwalks, jet fuel recharges. Boss: Specimen Zero (weak to Hornet).
-4. **Hellbound Gate**: lava sea, floating rock. Boss: Hellbound Abomination (weak to Inferno).
+All maps are walled in (solid walls you can't walk through) and about 3x bigger than the first version.
+1. **Gas Station Burn**: the burning gas station inside a walled dead town: brick buildings with lit windows, a cross street, street lights, a fenced parking lot, wrecks. Boss: The Charred Bear (weak to Thumper).
+2. **Hollow Woods**: black-and-white mist inside a ring of cliffs, a walled graveyard, a ruined church with a bell tower, cabins, lightning. Boss: The Watcher (weak to Hellhound).
+3. **Neon Bio-Lab**: steel-walled lab with a central atrium (four doorways), server racks, specimen tanks, pipes, catwalks, strobes. Jet fuel recharges. Boss: Specimen Zero (weak to Hornet).
+4. **Hellbound Gate**: lava crater with cliff walls, rock islands linked by bridges, floating stone. Boss: Hellbound Abomination (weak to Inferno).
+
+The Charred Bear has 1,900 HP. It charges and rams you (heavy hit and knockback), slams the ground, spits fire, and roars to call in hounds.
+Monsters come in sizes: runts (small, fast, weak), normal (random size), and brutes (huge, 2.6x health, worth 3x score).
+Textures (asphalt, grass, brick facades, concrete, steel, rock, wood, chain-link, server racks) are drawn in code, so nothing is downloaded.
 
 Each level has 3 waves, then a boss, then a portal to the next level.
 
@@ -16,7 +21,7 @@ Each level has 3 waves, then a boss, then a portal to the next level.
 RPG-9 rocket · Thumper bouncing grenades · Hellhound homing missiles · Hornet 6-rocket swarm · Inferno thermobaric with a napalm pool.
 
 ## Controls
-- Keyboard and mouse: WASD move, mouse aim, click fire, Space jump / double jump / hold to fly, Shift sprint, C walk, E lift and throw barrels, Q / wheel / 1-5 swap, F flashlight, T on-screen controller, Esc pause.
+- Keyboard and mouse: WASD move, mouse aim, click fire, Space jump / double jump / hold to fly, Shift sprint, C walk, E lift and throw barrels, Q / wheel / 1-5 swap, F flashlight modes (on, high beam, strobe that stuns monsters in the beam, off), T on-screen controller, Esc pause.
 - On-screen controller (touch): joystick, drag to look, FIRE, JUMP/FLY, LIFT, SWAP, LIGHT, RUN.
 - Gamepad: sticks, RT fire, A jump, B lift, X/RB swap, Y light, Start pause.
 
